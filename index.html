@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Cavalcante | Tech Portfolio</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #cfa25a;
+      --bg: #050505;
+      --glass: rgba(255, 255, 255, 0.03);
+      --glass-border: rgba(255, 255, 255, 0.1);
+      --text: #e0e0e0;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: var(--bg);
+      background-image: 
+        radial-gradient(circle at 20% 35%, rgba(207, 162, 90, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(207, 162, 90, 0.05) 0%, transparent 40%);
+      color: var(--text);
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Navbar Flutuante */
+    nav {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(10, 10, 10, 0.8);
+      backdrop-filter: blur(10px);
+      padding: 10px 30px;
+      border-radius: 50px;
+      border: 1px solid var(--glass-border);
+      z-index: 1000;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a { color: var(--text); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+    nav a:hover { color: var(--primary); }
+
+    /* Hero Section Dinâmica */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      background: linear-gradient(to right, #fff, var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .typing-text {
+      font-family: 'Fira Code', monospace;
+      color: var(--primary);
+      font-size: 1.2rem;
+      min-height: 1.6em;
+    }
+
+    /* Cards com Glassmorphism */
+    .container { max-width: 1100px; margin: 0 auto; padding: 100px 20px; }
+
+    .glass-card {
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      padding: 40px;
+      margin-bottom: 40px;
+      transition: 0.4s;
+    }
+
+    .glass-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 0 30px rgba(207, 162, 90, 0.1);
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    /* Grid de Experiência Estilizado */
+    .timeline-item {
+      border-left: 2px solid var(--primary);
+      padding-left: 25px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -9px;
+      top: 0;
+      width: 16px;
+      height: 16px;
+      background: var(--primary);
+      border-radius: 50%;
+    }
+
+    .badge {
+      background: rgba(207, 162, 90, 0.15);
+      color: var(--primary);
+      padding: 5px 15px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    /* Skills em Grid Animado */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid var(--glass-border);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      background: var(--primary);
+      color: #000;
+      transform: translateY(-10px);
+    }
+
+    .skill-box i { font-size: 2rem; margin-bottom: 10px; display: block; }
+
+    footer {
+      text-align: center;
+      padding: 60px 20px;
+      opacity: 0.5;
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+      nav { width: 90%; justify-content: space-around; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#exp">Experiência</a>
+    <a href="#skills">Habilidades</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section class="hero">
+    <div data-aos="zoom-in">
+      <p style="text-transform: uppercase; letter-spacing: 4px; font-size: 0.8rem; margin-bottom: 10px;">Analista de TI & Developer</p>
+      <h1>Victor Cavalcante</h1>
+      <div class="typing-text" id="typewriter"></div>
+    </div>
+  </section>
+
+  <div class="container">
+    
+    <section id="sobre" class="glass-card" data-aos="fade-up">
+      <h2 class="section-title"><i class="fa-solid fa-terminal"></i> root@victor:~$ whoami</h2>
+      <p>Estudante de <strong>ADS (UNIP)</strong> e Analista de Suporte focado em transformar problemas complexos em soluções simples. Atualmente otimizando infraestruturas na <strong>VALIDU</strong> através de automação e monitoramento inteligente.</p>
+    </section>
+
+    <section id="skills" class="glass-card" data-aos="fade-up">
+      <h2 class="section-title"><i class="fa-solid fa-layer-group"></i> Tech Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box"><i class="fa-solid fa-microchip"></i> Suporte N1</div>
+        <div class="skill-box"><i class="fa-solid fa-boxes-stacked"></i> OCS Inventory</div>
+        <div class="skill-box"><i class="fa-brands fa-linux"></i> Linux Admin</div>
+        <div class="skill-box"><i class="fa-brands fa-js"></i> JavaScript</div>
+        <div class="skill-box"><i class="fa-solid fa-shield-halved"></i> Pentest</div>
+        <div class="skill-box"><i class="fa-solid fa-database"></i> SQL Server</div>
+      </div>
+    </section>
+
+    <section id="exp" class="glass-card" data-aos="fade-up">
+      <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Jornada</h2>
+      
+      <div class="timeline-item">
+        <span class="badge">ATUAL</span>
+        <h3>Analista N1 de Suporte</h3>
+        <p style="color: var(--primary);">VALIDU Gestão de Recebíveis</p>
+        <p style="font-size: 0.9rem; margin-top: 10px;">Liderando o controle de ativos via OCS Inventory e garantindo a saúde da operação através de análise de KPIs.</p>
+      </div>
+
+      <div class="timeline-item">
+        <span class="badge">2024 - 2025</span>
+        <h3>Assistente de TI</h3>
+        <p style="color: var(--primary);">VALIDU Gestão de Recebíveis</p>
+        <p style="font-size: 0.9rem; margin-top: 10px;">Focado em infraestrutura de rede e hardware.</p>
+      </div>
+    </section>
+
+    <section id="contato" style="text-align: center;" data-aos="fade-up">
+      <h2 style="margin-bottom: 30px;">Vamos conversar?</h2>
+      <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <a href="https://wa.me/5511942297922" class="glass-card" style="padding: 20px 40px; margin: 0;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.linkedin.com/in/victor-cavalcante-53ab592ab/" class="glass-card" style="padding: 20px 40px; margin: 0;"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 | Desenvolvido com <span style="color: var(--primary);">_code</span> por Victor Cavalcante</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    // Efeito de digitação simples
+    const text = "Construindo infraestruturas sólidas e código eficiente.";
+    let i = 0;
+    function typeWriter() {
+      if (i < text.length) {
+        document.getElementById("typewriter").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 50);
+      }
+    }
+    typeWriter();
+  </script>
+</body>
+</html>
