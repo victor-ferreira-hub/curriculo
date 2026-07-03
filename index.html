@@ -3,9 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio de Victor Cavalcante, Analista de Suporte N1 com foco em infraestrutura, suporte técnico, automação, GLPI, OCS Inventory, Active Directory e desenvolvimento web." />
+  <meta name="description" content="Currículo web de Victor Cavalcante, Analista de TI Pleno com atuação em suporte, infraestrutura, automação de processos, GLPI, OCS Inventory, Active Directory, Microsoft 365, relatórios e desenvolvimento web." />
+  <meta name="keywords" content="Victor Cavalcante, Analista de TI Pleno, Suporte Técnico, Infraestrutura, GLPI, OCS Inventory, Active Directory, Microsoft 365, Automação, Desenvolvimento Web" />
+  <meta name="author" content="Victor Cavalcante" />
   <meta name="theme-color" content="#050505" />
-  <title>Victor Cavalcante | Portfólio de TI</title>
+  <meta property="og:title" content="Victor Cavalcante | Analista de TI Pleno" />
+  <meta property="og:description" content="Suporte, infraestrutura, automação, sistemas internos e soluções web para melhorar rotinas de TI e operação." />
+  <meta property="og:type" content="website" />
+  <title>Victor Cavalcante | Currículo Web de TI</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,17 +21,18 @@
   <style>
     :root {
       --primary: #d8aa62;
-      --primary-strong: #f0c77b;
+      --primary-strong: #f2ca82;
       --bg: #050505;
-      --bg-soft: #0b0b0d;
+      --bg-soft: #0a0a0d;
       --card: rgba(255, 255, 255, 0.045);
       --card-strong: rgba(255, 255, 255, 0.075);
       --border: rgba(255, 255, 255, 0.12);
-      --border-strong: rgba(216, 170, 98, 0.45);
-      --text: #f5f5f5;
-      --muted: #a7a7a7;
-      --dark: #050505;
+      --border-strong: rgba(216, 170, 98, 0.5);
+      --text: #f7f7f7;
+      --muted: #a8a8a8;
       --success: #86efac;
+      --danger: #fb7185;
+      --info: #93c5fd;
       --shadow: 0 22px 70px rgba(0, 0, 0, 0.45);
       --radius-lg: 28px;
       --radius-md: 18px;
@@ -34,23 +40,17 @@
       --max: 1160px;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       min-height: 100vh;
       background:
-        radial-gradient(circle at 12% 12%, rgba(216, 170, 98, 0.16), transparent 34%),
-        radial-gradient(circle at 86% 18%, rgba(255, 255, 255, 0.075), transparent 28%),
-        radial-gradient(circle at 80% 88%, rgba(216, 170, 98, 0.1), transparent 34%),
-        linear-gradient(180deg, #030303 0%, #080808 42%, #050505 100%);
+        radial-gradient(circle at 12% 10%, rgba(216, 170, 98, 0.18), transparent 30%),
+        radial-gradient(circle at 88% 14%, rgba(147, 197, 253, 0.08), transparent 26%),
+        radial-gradient(circle at 75% 92%, rgba(216, 170, 98, 0.11), transparent 34%),
+        linear-gradient(180deg, #020202 0%, #090909 45%, #050505 100%);
       color: var(--text);
       font-family: "Poppins", sans-serif;
       line-height: 1.65;
@@ -62,24 +62,19 @@
       position: fixed;
       inset: 0;
       pointer-events: none;
-      opacity: 0.28;
+      opacity: 0.25;
       background-image:
         linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
       background-size: 58px 58px;
-      mask-image: linear-gradient(to bottom, black 0%, transparent 75%);
+      mask-image: linear-gradient(to bottom, black 0%, transparent 78%);
       z-index: -1;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
+    ::selection { background: rgba(216,170,98,0.35); }
 
     .page-progress {
       position: fixed;
@@ -92,12 +87,27 @@
       box-shadow: 0 0 18px rgba(216, 170, 98, 0.55);
     }
 
+    .skip-link {
+      position: fixed;
+      left: 16px;
+      top: -60px;
+      z-index: 2500;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #080808;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .skip-link:focus { top: 16px; }
+
     .nav-wrap {
       position: fixed;
       top: 18px;
       left: 50%;
       transform: translateX(-50%);
-      width: min(calc(100% - 28px), 980px);
+      width: min(calc(100% - 28px), 1020px);
       z-index: 1000;
     }
 
@@ -111,7 +121,7 @@
       padding: 12px 18px;
       border: 1px solid var(--border);
       border-radius: 999px;
-      background: rgba(6, 6, 7, 0.76);
+      background: rgba(6, 6, 7, 0.78);
       backdrop-filter: blur(18px);
       box-shadow: 0 12px 50px rgba(0, 0, 0, 0.35);
     }
@@ -150,10 +160,10 @@
       align-items: center;
       justify-content: center;
       min-height: 38px;
-      padding: 0 14px;
+      padding: 0 12px;
       border-radius: 999px;
       color: rgba(255, 255, 255, 0.74);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
       letter-spacing: 0.7px;
       text-transform: uppercase;
@@ -189,7 +199,7 @@
     .hero-grid {
       width: min(100%, var(--max));
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
+      grid-template-columns: 1.08fr 0.92fr;
       align-items: center;
       gap: 42px;
     }
@@ -206,13 +216,13 @@
       background: rgba(216, 170, 98, 0.075);
       font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
     }
 
     .hero h1 {
-      max-width: 780px;
-      font-size: clamp(2.6rem, 6vw, 5.9rem);
+      max-width: 820px;
+      font-size: clamp(2.55rem, 5.7vw, 5.55rem);
       font-weight: 800;
       line-height: 0.98;
       letter-spacing: -3px;
@@ -226,10 +236,19 @@
       color: transparent;
     }
 
+    .role-line {
+      display: block;
+      margin-top: 10px;
+      color: #f4f4f4;
+      font-size: clamp(1.25rem, 2.5vw, 2.05rem);
+      line-height: 1.15;
+      letter-spacing: -0.8px;
+    }
+
     .hero-subtitle {
-      max-width: 680px;
-      color: #d4d4d4;
-      font-size: clamp(1rem, 2vw, 1.15rem);
+      max-width: 690px;
+      color: #d7d7d7;
+      font-size: clamp(1rem, 2vw, 1.14rem);
       margin-bottom: 22px;
     }
 
@@ -244,10 +263,7 @@
       font-size: 0.98rem;
     }
 
-    .typing-line::before {
-      content: "$";
-      color: var(--success);
-    }
+    .typing-line::before { content: "$"; color: var(--success); }
 
     .cursor {
       width: 9px;
@@ -292,15 +308,8 @@
       box-shadow: 0 16px 36px rgba(216, 170, 98, 0.2);
     }
 
-    .btn-ghost {
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.32);
-    }
+    .btn-ghost { color: var(--text); background: rgba(255, 255, 255, 0.04); }
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 18px 42px rgba(0, 0, 0, 0.32); }
 
     .hero-panel {
       position: relative;
@@ -341,22 +350,10 @@
       font-size: 0.77rem;
     }
 
-    .dots {
-      display: flex;
-      gap: 7px;
-    }
+    .dots { display: flex; gap: 7px; }
+    .dots span { width: 11px; height: 11px; border-radius: 50%; background: rgba(255, 255, 255, 0.28); }
 
-    .dots span {
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.28);
-    }
-
-    .terminal-body {
-      padding: 20px;
-      min-height: 360px;
-    }
+    .terminal-body { padding: 20px; min-height: 380px; }
 
     .terminal-line {
       display: grid;
@@ -364,16 +361,11 @@
       gap: 10px;
       margin-bottom: 15px;
       color: #d7d7d7;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
-    .terminal-line .cmd {
-      color: var(--success);
-    }
-
-    .terminal-line .answer {
-      color: var(--primary-strong);
-    }
+    .terminal-line .cmd { color: var(--success); }
+    .terminal-line .answer { color: var(--primary-strong); }
 
     .mini-stats {
       display: grid;
@@ -392,14 +384,11 @@
     .mini-stat strong {
       display: block;
       color: var(--primary-strong);
-      font-size: 1.45rem;
+      font-size: 1.28rem;
       line-height: 1.1;
     }
 
-    .mini-stat span {
-      color: var(--muted);
-      font-size: 0.74rem;
-    }
+    .mini-stat span { color: var(--muted); font-size: 0.72rem; }
 
     .container {
       width: min(100%, var(--max));
@@ -407,10 +396,7 @@
       padding: 0 20px 80px;
     }
 
-    .section {
-      scroll-margin-top: 110px;
-      margin-bottom: 34px;
-    }
+    .section { scroll-margin-top: 110px; margin-bottom: 34px; }
 
     .glass-card {
       position: relative;
@@ -460,14 +446,8 @@
       letter-spacing: -1px;
     }
 
-    .section-title i {
-      color: var(--primary);
-    }
-
-    .section-text {
-      max-width: 760px;
-      color: #d4d4d4;
-    }
+    .section-title i { color: var(--primary); }
+    .section-text { max-width: 780px; color: #d6d6d6; }
 
     .about-grid {
       display: grid;
@@ -488,49 +468,39 @@
       display: flex;
       gap: 12px;
       align-items: flex-start;
-      color: #d6d6d6;
+      color: #d8d8d8;
     }
 
     .about-list i,
-    .feature-item i {
-      margin-top: 5px;
-      color: var(--primary);
-    }
+    .feature-item i { margin-top: 5px; color: var(--primary); }
 
     .highlight-box {
       padding: 24px;
       border-radius: var(--radius-md);
-      border: 1px solid rgba(216, 170, 98, 0.22);
+      border: 1px solid rgba(216, 170, 98, 0.24);
       background: rgba(216, 170, 98, 0.075);
     }
 
-    .highlight-box h3 {
-      margin-bottom: 10px;
-      color: var(--primary-strong);
-      font-size: 1rem;
-    }
-
-    .highlight-box p {
-      color: #d8d8d8;
-      font-size: 0.95rem;
-    }
+    .highlight-box h3 { margin-bottom: 10px; color: var(--primary-strong); font-size: 1rem; }
+    .highlight-box p { color: #d8d8d8; font-size: 0.95rem; }
 
     .feature-grid,
     .project-grid,
     .skills-grid,
-    .formation-grid {
+    .formation-grid,
+    .numbers-grid {
       display: grid;
       gap: 18px;
     }
 
-    .feature-grid {
-      grid-template-columns: repeat(4, 1fr);
-    }
+    .feature-grid { grid-template-columns: repeat(4, 1fr); }
+    .numbers-grid { grid-template-columns: repeat(4, 1fr); }
 
     .feature-card,
     .project-card,
     .skill-card,
-    .formation-card {
+    .formation-card,
+    .number-card {
       border: 1px solid rgba(255, 255, 255, 0.1);
       border-radius: var(--radius-md);
       background: rgba(255, 255, 255, 0.035);
@@ -540,15 +510,14 @@
     .feature-card:hover,
     .project-card:hover,
     .skill-card:hover,
-    .formation-card:hover {
+    .formation-card:hover,
+    .number-card:hover {
       transform: translateY(-5px);
       border-color: var(--border-strong);
       background: rgba(255, 255, 255, 0.055);
     }
 
-    .feature-card {
-      padding: 22px;
-    }
+    .feature-card { padding: 22px; }
 
     .feature-card i {
       width: 46px;
@@ -564,26 +533,23 @@
 
     .feature-card h3,
     .project-card h3,
-    .formation-card h3 {
-      margin-bottom: 9px;
-      font-size: 1.03rem;
-    }
+    .formation-card h3,
+    .number-card h3 { margin-bottom: 9px; font-size: 1.03rem; }
 
     .feature-card p,
     .project-card p,
     .formation-card p,
-    .timeline-content p {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
+    .timeline-content p,
+    .number-card p { color: var(--muted); font-size: 0.92rem; }
 
-    .project-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
+    .number-card { padding: 22px; }
+    .number-card strong { display: block; color: var(--primary-strong); font-size: 1.8rem; line-height: 1; margin-bottom: 10px; }
+
+    .project-grid { grid-template-columns: repeat(2, 1fr); }
 
     .project-card {
       padding: 24px;
-      min-height: 230px;
+      min-height: 255px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -623,11 +589,9 @@
       font-weight: 700;
     }
 
-    .timeline {
-      position: relative;
-      display: grid;
-      gap: 22px;
-    }
+    .badge.badge-current { background: rgba(134, 239, 172, 0.12); border-color: rgba(134, 239, 172, 0.28); color: var(--success); }
+
+    .timeline { position: relative; display: grid; gap: 22px; }
 
     .timeline::before {
       content: "";
@@ -674,11 +638,7 @@
       flex-wrap: wrap;
     }
 
-    .company {
-      color: var(--primary-strong);
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
+    .company { color: var(--primary-strong); font-weight: 700; margin-bottom: 10px; }
 
     .results-list {
       display: grid;
@@ -695,19 +655,10 @@
       font-size: 0.92rem;
     }
 
-    .results-list li::before {
-      content: "✓";
-      color: var(--success);
-      font-weight: 800;
-    }
+    .results-list li::before { content: "✓"; color: var(--success); font-weight: 800; }
 
-    .skills-grid {
-      grid-template-columns: repeat(4, 1fr);
-    }
-
-    .skill-card {
-      padding: 18px;
-    }
+    .skills-grid { grid-template-columns: repeat(4, 1fr); }
+    .skill-card { padding: 18px; }
 
     .skill-card h3 {
       display: flex;
@@ -718,11 +669,7 @@
       font-size: 1rem;
     }
 
-    .skill-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .skill-pill {
       padding: 7px 10px;
@@ -733,13 +680,8 @@
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .formation-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    .formation-card {
-      padding: 22px;
-    }
+    .formation-grid { grid-template-columns: repeat(2, 1fr); }
+    .formation-card { padding: 22px; }
 
     .contact-card {
       text-align: center;
@@ -755,22 +697,10 @@
       letter-spacing: -1.4px;
     }
 
-    .contact-card p {
-      max-width: 690px;
-      margin: 0 auto 26px;
-      color: #d5d5d5;
-    }
+    .contact-card p { max-width: 710px; margin: 0 auto 26px; color: #d5d5d5; }
+    .contact-actions { justify-content: center; }
 
-    .contact-actions {
-      justify-content: center;
-    }
-
-    footer {
-      padding: 34px 20px 90px;
-      color: rgba(255,255,255,0.52);
-      text-align: center;
-      font-size: 0.82rem;
-    }
+    footer { padding: 34px 20px 90px; color: rgba(255,255,255,0.52); text-align: center; font-size: 0.82rem; }
 
     .whatsapp-float {
       position: fixed;
@@ -789,44 +719,30 @@
       transition: 0.25s ease;
     }
 
-    .whatsapp-float:hover {
-      transform: translateY(-4px) scale(1.03);
+    .whatsapp-float:hover { transform: translateY(-4px) scale(1.03); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+    }
+
+    @media (max-width: 1060px) {
+      .nav-links a { padding: 0 9px; font-size: 0.72rem; }
     }
 
     @media (max-width: 980px) {
       .hero-grid,
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-panel {
-        order: -1;
-      }
-
-      .terminal-body {
-        min-height: auto;
-      }
-
+      .about-grid { grid-template-columns: 1fr; }
+      .hero-panel { order: -1; }
+      .terminal-body { min-height: auto; }
       .feature-grid,
-      .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .skills-grid,
+      .numbers-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 760px) {
-      .nav-wrap {
-        top: 12px;
-        width: calc(100% - 20px);
-      }
-
-      nav {
-        border-radius: 24px;
-      }
-
-      .menu-btn {
-        display: grid;
-        place-items: center;
-      }
+      .nav-wrap { top: 12px; width: calc(100% - 20px); }
+      nav { border-radius: 24px; }
+      .menu-btn { display: grid; place-items: center; }
 
       .nav-links {
         position: absolute;
@@ -843,80 +759,34 @@
         backdrop-filter: blur(18px);
       }
 
-      .nav-links.open {
-        display: flex;
-      }
-
-      .nav-links a {
-        justify-content: flex-start;
-        min-height: 44px;
-      }
-
-      .hero {
-        padding-top: 132px;
-        place-items: start center;
-      }
-
-      .hero h1 {
-        letter-spacing: -1.7px;
-      }
-
-      .hero-panel {
-        padding: 14px;
-      }
-
+      .nav-links.open { display: flex; }
+      .nav-links a { justify-content: flex-start; min-height: 44px; }
+      .hero { padding-top: 132px; place-items: start center; }
+      .hero h1 { letter-spacing: -1.7px; }
+      .hero-panel { padding: 14px; }
       .mini-stats,
       .project-grid,
-      .formation-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .section-header {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .glass-card {
-        border-radius: 22px;
-      }
+      .formation-grid { grid-template-columns: 1fr; }
+      .section-header { align-items: flex-start; flex-direction: column; }
+      .glass-card { border-radius: 22px; }
     }
 
     @media (max-width: 540px) {
       .feature-grid,
-      .skills-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .brand span:last-child {
-        display: none;
-      }
-
+      .skills-grid,
+      .numbers-grid { grid-template-columns: 1fr; }
+      .brand span:last-child { display: none; }
       .hero-actions .btn,
-      .contact-actions .btn {
-        width: 100%;
-      }
-
-      .timeline-item {
-        grid-template-columns: 30px 1fr;
-        gap: 14px;
-      }
-
-      .timeline-dot {
-        width: 28px;
-        height: 28px;
-      }
-
-      .timeline::before {
-        left: 13px;
-      }
-
-      footer {
-        padding-bottom: 100px;
-      }
+      .contact-actions .btn { width: 100%; }
+      .timeline-item { grid-template-columns: 30px 1fr; gap: 14px; }
+      .timeline-dot { width: 28px; height: 28px; }
+      .timeline::before { left: 13px; }
+      footer { padding-bottom: 100px; }
     }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#sobre">Pular para o conteúdo</a>
   <div class="page-progress" id="pageProgress"></div>
 
   <header class="nav-wrap">
@@ -933,6 +803,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#atuacao">Atuação</a></li>
+        <li><a href="#resultados">Resultados</a></li>
         <li><a href="#projetos">Projetos</a></li>
         <li><a href="#experiencia">Experiência</a></li>
         <li><a href="#skills">Tech</a></li>
@@ -941,21 +812,22 @@
     </nav>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero" id="inicio">
       <div class="hero-grid">
         <div class="hero-content" data-aos="fade-right">
-          <div class="eyebrow"><i class="fa-solid fa-shield-halved"></i> Infraestrutura • Suporte • Automação</div>
-          <h1><span class="gradient-text">Victor Cavalcante</span><br>Analista de TI</h1>
+          <div class="eyebrow"><i class="fa-solid fa-shield-halved"></i> Suporte • Infraestrutura • Automação</div>
+          <h1><span class="gradient-text">Victor Cavalcante</span><span class="role-line">Analista de TI Pleno</span></h1>
           <p class="hero-subtitle">
-            Atuo com suporte técnico, infraestrutura, gestão de ativos e desenvolvimento de soluções web para organizar processos, reduzir falhas e melhorar a operação de TI.
+            Profissional de TI com atuação em suporte técnico, infraestrutura, Microsoft 365, Active Directory, GLPI, OCS Inventory, relatórios operacionais e criação de soluções web para automatizar rotinas e melhorar processos internos.
           </p>
           <div class="typing-line">
             <span id="typewriter"></span><span class="cursor" aria-hidden="true"></span>
           </div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projetos"><i class="fa-solid fa-code"></i> Ver projetos</a>
-            <a class="btn btn-ghost" href="#contato"><i class="fa-solid fa-paper-plane"></i> Falar comigo</a>
+            <a class="btn btn-ghost" href="#experiencia"><i class="fa-solid fa-briefcase"></i> Ver experiência</a>
+            <a class="btn btn-ghost" href="#contato"><i class="fa-solid fa-paper-plane"></i> Contato</a>
           </div>
         </div>
 
@@ -967,24 +839,26 @@
             </div>
             <div class="terminal-body">
               <div class="terminal-line"><span class="cmd">$</span><span>whoami</span></div>
-              <div class="terminal-line"><span></span><span class="answer">Analista de Suporte N1 • Infraestrutura • Web</span></div>
+              <div class="terminal-line"><span></span><span class="answer">Analista de TI Pleno • Suporte • Infra • Automação</span></div>
               <div class="terminal-line"><span class="cmd">$</span><span>stack --list</span></div>
-              <div class="terminal-line"><span></span><span>GLPI • OCS Inventory • AD/GPO • Linux • PHP • MySQL</span></div>
+              <div class="terminal-line"><span></span><span>GLPI • OCS • AD/GPO • M365 • Linux • Hyper-V • SQL</span></div>
               <div class="terminal-line"><span class="cmd">$</span><span>focus --current</span></div>
-              <div class="terminal-line"><span></span><span class="answer">Organizar ativos, automatizar rotinas e melhorar a experiência do usuário.</span></div>
+              <div class="terminal-line"><span></span><span class="answer">Padronizar rotinas, organizar ativos e transformar operação manual em processo automatizado.</span></div>
+              <div class="terminal-line"><span class="cmd">$</span><span>softskills --show</span></div>
+              <div class="terminal-line"><span></span><span>Comunicação • Liderança • Documentação • Visão de melhoria contínua</span></div>
 
               <div class="mini-stats">
                 <div class="mini-stat">
-                  <strong>N1</strong>
-                  <span>Suporte técnico</span>
+                  <strong>Pleno</strong>
+                  <span>Suporte e infraestrutura</span>
                 </div>
                 <div class="mini-stat">
-                  <strong>TI</strong>
-                  <span>Infraestrutura</span>
+                  <strong>+2</strong>
+                  <span>Estagiários apoiados</span>
                 </div>
                 <div class="mini-stat">
                   <strong>Web</strong>
-                  <span>Soluções internas</span>
+                  <span>Ferramentas internas</span>
                 </div>
               </div>
             </div>
@@ -1005,20 +879,20 @@
         <div class="about-grid">
           <div>
             <p class="section-text">
-              Sou profissional de TI com experiência em suporte N1, infraestrutura, controle de ativos, usuários, permissões, inventário e melhoria de processos internos. Tenho facilidade para transformar problemas operacionais em soluções práticas usando tecnologia.
+              Sou Victor Cavalcante, Analista de TI Pleno, com experiência prática em suporte N1/N2, infraestrutura, controle de ativos, administração de acessos, documentação técnica e automação de processos internos. Tenho facilidade em entender a dor da operação e transformar demandas repetitivas em soluções simples, organizadas e funcionais.
             </p>
             <ul class="about-list">
-              <li><i class="fa-solid fa-circle-check"></i><span>Atendimento e diagnóstico de chamados técnicos presenciais e remotos.</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>Administração de usuários, grupos, permissões e políticas no Active Directory.</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>Implantação e organização de ferramentas como GLPI e OCS Inventory.</span></li>
-              <li><i class="fa-solid fa-circle-check"></i><span>Criação de páginas, dashboards e ferramentas internas com HTML, CSS, JavaScript, PHP e MySQL.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Atendimento presencial e remoto, diagnóstico de falhas, manutenção de estações, impressoras, acessos, telefonia e sistemas internos.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Administração de usuários, grupos, permissões e políticas em Active Directory, Microsoft 365, SharePoint e ambientes corporativos.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Organização de inventário, chamados e ativos com GLPI e OCS Inventory, melhorando rastreabilidade e controle técnico.</span></li>
+              <li><i class="fa-solid fa-circle-check"></i><span>Desenvolvimento de páginas, dashboards, relatórios e ferramentas internas com HTML, CSS, JavaScript, PHP, MySQL e automações em planilhas.</span></li>
             </ul>
           </div>
 
           <div class="highlight-box">
             <h3><i class="fa-solid fa-bolt"></i> Meu diferencial</h3>
             <p>
-              Eu não fico só no suporte do dia a dia. Também busco padronizar processos, documentar rotinas, automatizar tarefas e criar soluções simples para evitar que o mesmo problema volte a acontecer.
+              Além de resolver chamados, eu busco entender a causa do problema, documentar o processo e criar formas de reduzir retrabalho. Minha atuação une suporte, infraestrutura, dados e desenvolvimento web para entregar uma TI mais organizada e eficiente.
             </p>
           </div>
         </div>
@@ -1030,29 +904,61 @@
             <p class="section-kicker">Atuação</p>
             <h2 class="section-title"><i class="fa-solid fa-screwdriver-wrench"></i> O que eu faço</h2>
           </div>
-          <p class="section-text">Principais frentes de trabalho que conectam suporte, infraestrutura e desenvolvimento.</p>
+          <p class="section-text">Frentes em que atuo conectando suporte, infraestrutura, automação e desenvolvimento de soluções internas.</p>
         </div>
 
         <div class="feature-grid">
           <article class="feature-card">
             <i class="fa-solid fa-headset"></i>
             <h3>Suporte técnico</h3>
-            <p>Atendimento a usuários, análise de falhas, configuração de máquinas, impressoras, acessos e sistemas internos.</p>
+            <p>Atendimento N1/N2, diagnóstico de incidentes, configuração de máquinas, impressoras, acessos, e-mails, sistemas internos e suporte ao usuário final.</p>
           </article>
           <article class="feature-card">
             <i class="fa-solid fa-network-wired"></i>
             <h3>Infraestrutura</h3>
-            <p>Organização de rede, servidores, AD, GPO, Hyper-V, Linux, permissões e padronização de ambiente.</p>
+            <p>Ambientes Windows e Linux, Active Directory, GPO, Hyper-V, pfSense, servidores, redes, permissões, telefonia IP e padronização técnica.</p>
           </article>
           <article class="feature-card">
             <i class="fa-solid fa-boxes-stacked"></i>
-            <h3>Inventário de ativos</h3>
-            <p>Controle e inventário com OCS Inventory e GLPI para melhorar rastreabilidade e gestão dos equipamentos.</p>
+            <h3>Gestão de ativos</h3>
+            <p>Inventário de hardware e software, organização de chamados, controle de equipamentos, auditoria de ativos e estruturação com GLPI e OCS.</p>
           </article>
           <article class="feature-card">
-            <i class="fa-solid fa-code"></i>
-            <h3>Web e automação</h3>
-            <p>Criação de painéis, landing pages, relatórios e ferramentas simples para acelerar rotinas operacionais.</p>
+            <i class="fa-solid fa-robot"></i>
+            <h3>Automação e dados</h3>
+            <p>Criação de rotinas para separar arquivos, gerar relatórios, consolidar indicadores, validar registros e diminuir processos manuais repetitivos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="resultados" class="section glass-card" data-aos="fade-up">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Resultados</p>
+            <h2 class="section-title"><i class="fa-solid fa-chart-simple"></i> Impacto na operação</h2>
+          </div>
+        </div>
+
+        <div class="numbers-grid">
+          <article class="number-card">
+            <strong>GLPI</strong>
+            <h3>Chamados e ativos</h3>
+            <p>Organização de fluxo de atendimento, inventário e histórico técnico para melhorar controle da operação.</p>
+          </article>
+          <article class="number-card">
+            <strong>OCS</strong>
+            <h3>Inventário automatizado</h3>
+            <p>Apoio em estrutura de coleta de hardware e software para rastreabilidade dos equipamentos.</p>
+          </article>
+          <article class="number-card">
+            <strong>AD</strong>
+            <h3>Acessos e permissões</h3>
+            <p>Administração de usuários, grupos, permissões e políticas em ambiente corporativo.</p>
+          </article>
+          <article class="number-card">
+            <strong>Web</strong>
+            <h3>Soluções internas</h3>
+            <p>Criação de páginas, painéis e automações para acelerar rotinas de TI e operação.</p>
           </article>
         </div>
       </section>
@@ -1068,13 +974,14 @@
         <div class="project-grid">
           <article class="project-card">
             <div>
-              <div class="project-icon"><i class="fa-solid fa-ticket"></i></div>
-              <h3>Sistema de Rifas Profissional</h3>
-              <p>Painel administrativo para cadastro de rifas, controle de participantes, números, status de pagamento e gestão do sorteio.</p>
+              <div class="project-icon"><i class="fa-solid fa-file-import"></i></div>
+              <h3>Automação de protocolos e arquivos operacionais</h3>
+              <p>Ferramenta para organizar bases, separar layouts por tipo de comunicação, identificar registros e reduzir etapas manuais em rotinas de inclusão e protocolo.</p>
               <div class="tags">
-                <span class="tag">HTML</span>
-                <span class="tag">PHP</span>
-                <span class="tag">MySQL</span>
+                <span class="tag">Excel</span>
+                <span class="tag">CSV</span>
+                <span class="tag">Automação</span>
+                <span class="tag">Processos</span>
               </div>
             </div>
           </article>
@@ -1082,12 +989,13 @@
           <article class="project-card">
             <div>
               <div class="project-icon"><i class="fa-solid fa-desktop"></i></div>
-              <h3>Integração GLPI + OCS</h3>
-              <p>Estrutura para inventariar hardware e software, centralizar ativos e melhorar o controle técnico dos equipamentos.</p>
+              <h3>Integração GLPI + OCS Inventory</h3>
+              <p>Estrutura para inventariar hardware e software, centralizar ativos, melhorar o controle técnico e facilitar a gestão de equipamentos da empresa.</p>
               <div class="tags">
                 <span class="tag">GLPI</span>
                 <span class="tag">OCS</span>
                 <span class="tag">Linux</span>
+                <span class="tag">Inventário</span>
               </div>
             </div>
           </article>
@@ -1095,12 +1003,13 @@
           <article class="project-card">
             <div>
               <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
-              <h3>Dashboard de Monitoramento</h3>
-              <p>Interface visual para acompanhar indicadores, registros e rotinas internas de operação com leitura rápida e layout responsivo.</p>
+              <h3>Dashboards e relatórios operacionais</h3>
+              <p>Interfaces para acompanhar indicadores, registros, envios, bases e rotinas internas com visual responsivo, filtros e leitura rápida para tomada de decisão.</p>
               <div class="tags">
                 <span class="tag">JavaScript</span>
                 <span class="tag">Dashboard</span>
                 <span class="tag">Relatórios</span>
+                <span class="tag">Dados</span>
               </div>
             </div>
           </article>
@@ -1108,12 +1017,41 @@
           <article class="project-card">
             <div>
               <div class="project-icon"><i class="fa-solid fa-globe"></i></div>
-              <h3>Sites e Landing Pages</h3>
-              <p>Desenvolvimento de páginas modernas com foco em apresentação profissional, conversão, responsividade e contato rápido.</p>
+              <h3>Sites e landing pages profissionais</h3>
+              <p>Criação de páginas modernas e responsivas para apresentação institucional, portfólios, sistemas internos, catálogos e páginas de conversão.</p>
               <div class="tags">
-                <span class="tag">HTML/CSS</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
                 <span class="tag">UX</span>
                 <span class="tag">Mobile</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Consultas e apoio em bases de dados</h3>
+              <p>Uso de SQL e validação de registros para apoiar extrações, conferências, filtros por credor/status e geração de informações para a operação.</p>
+              <div class="tags">
+                <span class="tag">SQL</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">phpMyAdmin</span>
+                <span class="tag">Relatórios</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <h3>Segurança e controle de ambiente</h3>
+              <p>Apoio em políticas de acesso, antivírus corporativo, permissões, bloqueios, boas práticas e organização de ambiente para reduzir riscos operacionais.</p>
+              <div class="tags">
+                <span class="tag">Bitdefender</span>
+                <span class="tag">Firewall</span>
+                <span class="tag">Políticas</span>
+                <span class="tag">Acessos</span>
               </div>
             </div>
           </article>
@@ -1124,7 +1062,7 @@
         <div class="section-header">
           <div>
             <p class="section-kicker">Carreira</p>
-            <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experiência e resultados</h2>
+            <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experiência profissional</h2>
           </div>
         </div>
 
@@ -1133,16 +1071,34 @@
             <div class="timeline-dot"><i class="fa-solid fa-arrow-up"></i></div>
             <div class="timeline-content">
               <div class="timeline-head">
-                <h3>Analista de Suporte N1</h3>
-                <span class="badge">Atual</span>
+                <h3>Analista de TI Pleno</h3>
+                <span class="badge badge-current">Atual</span>
               </div>
               <p class="company">VALIDU Gestão de Recebíveis</p>
-              <p>Atuação com suporte a usuários, infraestrutura, sistemas internos, inventário de ativos e organização de processos técnicos.</p>
+              <p>Atuação em suporte técnico, infraestrutura, sistemas internos, inventário, automação de rotinas e melhoria de processos de TI para apoiar a operação.</p>
               <ul class="results-list">
-                <li>Organização e melhoria do controle de ativos com GLPI e OCS Inventory.</li>
-                <li>Criação de soluções internas para relatórios, painéis e rotinas operacionais.</li>
-                <li>Configuração e administração de usuários, permissões e políticas via Active Directory.</li>
-                <li>Apoio em ambientes Linux, servidores, rede, impressoras, segurança e telefonia IP.</li>
+                <li>Atendimento a usuários, diagnóstico e resolução de incidentes em ambiente corporativo.</li>
+                <li>Administração de Active Directory, permissões, Microsoft 365, acessos e políticas internas.</li>
+                <li>Organização de inventário e controle de ativos com GLPI e OCS Inventory.</li>
+                <li>Criação de dashboards, relatórios e automações para otimizar rotinas operacionais.</li>
+                <li>Apoio em Linux, Hyper-V, servidores, rede, impressoras, segurança, telefonia IP e documentação técnica.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Analista de TI / Apoio Técnico</h3>
+                <span class="badge">CAMEC-SP</span>
+              </div>
+              <p class="company">CAMEC-SP Justiça Arbitral</p>
+              <p>Apoio em demandas de TI, organização de bases, relatórios de comunicação, controle de acessos, automações e melhorias em processos internos.</p>
+              <ul class="results-list">
+                <li>Criação e melhoria de rotinas para e-mail, SMS, carta, WhatsApp e bases operacionais.</li>
+                <li>Apoio em automações de planilhas, validação de registros e separação de arquivos por layout.</li>
+                <li>Suporte a usuários, organização de documentação e apoio em ferramentas internas.</li>
               </ul>
             </div>
           </article>
@@ -1151,11 +1107,11 @@
             <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
             <div class="timeline-content">
               <div class="timeline-head">
-                <h3>Assistente de TI</h3>
-                <span class="badge">2024 - 2025</span>
+                <h3>Assistente de TI / Suporte</h3>
+                <span class="badge">Evolução de carreira</span>
               </div>
               <p class="company">VALIDU Gestão de Recebíveis</p>
-              <p>Suporte presencial e remoto, manutenção de estações, acompanhamento de chamados e apoio direto à operação.</p>
+              <p>Experiência inicial em suporte presencial e remoto, manutenção de estações, acompanhamento de chamados, apoio direto à operação e evolução para responsabilidades de infraestrutura.</p>
             </div>
           </article>
         </div>
@@ -1171,13 +1127,14 @@
 
         <div class="skills-grid">
           <article class="skill-card">
-            <h3><i class="fa-solid fa-server"></i> Infra</h3>
+            <h3><i class="fa-solid fa-server"></i> Infraestrutura</h3>
             <div class="skill-list">
               <span class="skill-pill">Windows</span>
               <span class="skill-pill">Linux</span>
               <span class="skill-pill">Hyper-V</span>
               <span class="skill-pill">pfSense</span>
               <span class="skill-pill">Zabbix</span>
+              <span class="skill-pill">Redes</span>
             </div>
           </article>
 
@@ -1186,19 +1143,22 @@
             <div class="skill-list">
               <span class="skill-pill">GLPI</span>
               <span class="skill-pill">OCS Inventory</span>
-              <span class="skill-pill">AD</span>
+              <span class="skill-pill">Active Directory</span>
               <span class="skill-pill">GPO</span>
               <span class="skill-pill">Impressoras</span>
+              <span class="skill-pill">Telefonia IP</span>
             </div>
           </article>
 
           <article class="skill-card">
-            <h3><i class="fa-solid fa-shield-halved"></i> Segurança</h3>
+            <h3><i class="fa-solid fa-cloud"></i> Microsoft 365</h3>
             <div class="skill-list">
-              <span class="skill-pill">Bitdefender</span>
+              <span class="skill-pill">Outlook</span>
+              <span class="skill-pill">Teams</span>
+              <span class="skill-pill">OneDrive</span>
+              <span class="skill-pill">SharePoint</span>
+              <span class="skill-pill">Entra ID</span>
               <span class="skill-pill">Permissões</span>
-              <span class="skill-pill">Firewall</span>
-              <span class="skill-pill">Políticas</span>
             </div>
           </article>
 
@@ -1210,30 +1170,86 @@
               <span class="skill-pill">JavaScript</span>
               <span class="skill-pill">PHP</span>
               <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">SQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3><i class="fa-solid fa-shield-halved"></i> Segurança</h3>
+            <div class="skill-list">
+              <span class="skill-pill">Bitdefender</span>
+              <span class="skill-pill">Firewall</span>
+              <span class="skill-pill">Políticas</span>
+              <span class="skill-pill">Controle de acesso</span>
+              <span class="skill-pill">Boas práticas</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3><i class="fa-solid fa-file-lines"></i> Operação</h3>
+            <div class="skill-list">
+              <span class="skill-pill">Relatórios</span>
+              <span class="skill-pill">Excel</span>
+              <span class="skill-pill">CSV</span>
+              <span class="skill-pill">Dashboards</span>
+              <span class="skill-pill">Documentação</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3><i class="fa-solid fa-sitemap"></i> Processos</h3>
+            <div class="skill-list">
+              <span class="skill-pill">Padronização</span>
+              <span class="skill-pill">Inventário</span>
+              <span class="skill-pill">Automação</span>
+              <span class="skill-pill">Melhoria contínua</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3><i class="fa-solid fa-user-group"></i> Soft skills</h3>
+            <div class="skill-list">
+              <span class="skill-pill">Comunicação</span>
+              <span class="skill-pill">Liderança</span>
+              <span class="skill-pill">Organização</span>
+              <span class="skill-pill">Proatividade</span>
+              <span class="skill-pill">Aprendizado contínuo</span>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section glass-card" data-aos="fade-up">
+      <section id="formacao" class="section glass-card" data-aos="fade-up">
         <div class="section-header">
           <div>
             <p class="section-kicker">Formação</p>
-            <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Formação e perfil</h2>
+            <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Formação e desenvolvimento</h2>
           </div>
         </div>
 
         <div class="formation-grid">
           <article class="formation-card">
             <h3>Análise e Desenvolvimento de Sistemas</h3>
-            <p>Formação superior em andamento, com foco em desenvolvimento, banco de dados, lógica e soluções de software.</p>
-            <div class="tags"><span class="tag">Cursando</span><span class="tag">ADS</span></div>
+            <p>Formação superior em andamento, com foco em lógica, programação, banco de dados, desenvolvimento web e soluções de software.</p>
+            <div class="tags"><span class="tag">Cursando</span><span class="tag">ADS</span><span class="tag">Tecnologia</span></div>
           </article>
 
           <article class="formation-card">
             <h3>Técnico em Administração</h3>
-            <p>Base administrativa que ajuda na organização de processos, documentação, comunicação e visão de negócio.</p>
-            <div class="tags"><span class="tag">Processos</span><span class="tag">Organização</span></div>
+            <p>Base administrativa que contribui para organização de processos, documentação, comunicação, análise operacional e visão de negócio.</p>
+            <div class="tags"><span class="tag">Processos</span><span class="tag">Organização</span><span class="tag">Gestão</span></div>
+          </article>
+
+          <article class="formation-card">
+            <h3>Cybersecurity e Linux</h3>
+            <p>Interesse e estudos em segurança da informação, Linux, fundamentos de redes, boas práticas de proteção e evolução para área de cyber.</p>
+            <div class="tags"><span class="tag">IDCiber</span><span class="tag">Linux</span><span class="tag">Cybersecurity</span></div>
+          </article>
+
+          <article class="formation-card">
+            <h3>Desenvolvimento Web</h3>
+            <p>Estudos e projetos práticos com HTML, CSS, JavaScript, PHP, MySQL, interfaces responsivas e criação de soluções para problemas reais.</p>
+            <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">PHP/MySQL</span></div>
           </article>
         </div>
       </section>
@@ -1242,7 +1258,7 @@
         <p class="section-kicker">Contato</p>
         <h2>Vamos conversar sobre tecnologia, suporte ou projetos?</h2>
         <p>
-          Estou disponível para oportunidades na área de TI, projetos web e melhorias de processos internos com foco em resultado e organização.
+          Estou aberto a oportunidades e conexões na área de TI, infraestrutura, suporte, automação e desenvolvimento de soluções internas com foco em resultado, organização e melhoria contínua.
         </p>
         <div class="contact-actions">
           <a class="btn btn-primary" href="https://wa.me/5511942297922" target="_blank" rel="noopener">
@@ -1264,7 +1280,7 @@
   </a>
 
   <footer>
-    <p>© 2026 • Victor Cavalcante • Portfólio de TI desenvolvido com foco em performance, responsividade e apresentação profissional.</p>
+    <p>© 2026 • Victor Cavalcante • Currículo web desenvolvido com foco em performance, responsividade e apresentação profissional.</p>
   </footer>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -1312,10 +1328,11 @@
     updateProgressAndActiveLink();
 
     const phrases = [
-      "Transformando suporte em solução.",
-      "Infraestrutura organizada gera resultado.",
+      "Suporte com visão de dono.",
+      "Infraestrutura organizada evita retrabalho.",
       "Automação simples, impacto real.",
-      "Tecnologia com foco na operação."
+      "TI conectada com a operação.",
+      "Documentação, padrão e melhoria contínua."
     ];
 
     const typeTarget = document.getElementById("typewriter");
